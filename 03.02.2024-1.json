@@ -1,0 +1,25 @@
+{
+    "name": "Bobby Davis",
+    "age": 101,
+    "address": {
+        "street": "Matthew Brook",
+        "city": "Cherylport",
+        "state": "Kansas",
+        "zip": "36845"
+    },
+    "contact": {
+        "phone": "(596)271-7454",
+        "servicePhone": "800884738"
+    },
+    "birthday": "1924-03-03",
+    "ip": "174.255.41.58",
+    "foo": "bar",
+    "profile": {
+        "about": "Market deep sing establish pressure happy best. Table less thing art source. Goal chair month move lay age international. Off safe new their.\nName movement new best security.",
+        "bio": "Lawyer specific explain notice. Argue research seven minute candidate. Across research as nation respond perform build model. Public social side network identify."
+    },
+    "currency": [
+        "BOB",
+        "Bolivian boliviano"
+    ]
+}
