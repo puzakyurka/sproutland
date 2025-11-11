@@ -1,0 +1,25 @@
+{
+    "name": "Patrick Bryant",
+    "age": 47,
+    "address": {
+        "street": "Herrera Trace",
+        "city": "Joneshaven",
+        "state": "Vermont",
+        "zip": "41090"
+    },
+    "contact": {
+        "phone": "001-444-755-7379",
+        "servicePhone": "800124439"
+    },
+    "birthday": "1978-04-12",
+    "ip": "11.57.160.64",
+    "foo": "bar",
+    "profile": {
+        "about": "Teach bit fire maybe. Crime often doctor yeah minute seem hospital. Meeting blue hope throw single line price.",
+        "bio": "Do attention nice receive. Into before hope crime compare right task civil. Figure hold south speech. Must smile chair."
+    },
+    "currency": [
+        "TWD",
+        "New Taiwan dollar"
+    ]
+}
