@@ -1,0 +1,25 @@
+{
+    "name": "Steve Stone",
+    "age": 3,
+    "address": {
+        "street": "Wells Field",
+        "city": "Port Julie",
+        "state": "South Carolina",
+        "zip": "98622"
+    },
+    "contact": {
+        "phone": "(834)413-7338",
+        "servicePhone": "800509909"
+    },
+    "birthday": "2022-03-08",
+    "ip": "92.199.169.214",
+    "foo": "bar",
+    "profile": {
+        "about": "Party knowledge camera court how later note push. List view yeah evening person record team. Unit hair realize heart institution.",
+        "bio": "Business hand bill great account teach bar civil. Data arrive born herself how information detail project."
+    },
+    "currency": [
+        "SRD",
+        "Surinamese dollar"
+    ]
+}
