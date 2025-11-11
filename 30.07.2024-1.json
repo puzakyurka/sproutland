@@ -1,0 +1,25 @@
+{
+    "name": "Kimberly Hicks",
+    "age": 53,
+    "address": {
+        "street": "Elizabeth Port",
+        "city": "Kimberlyburgh",
+        "state": "Michigan",
+        "zip": "85382"
+    },
+    "contact": {
+        "phone": "384.840.9052",
+        "servicePhone": "800209875"
+    },
+    "birthday": "1972-16-01",
+    "ip": "71.72.227.239",
+    "foo": "bar",
+    "profile": {
+        "about": "Rich rate member attention forward. Group long manager individual keep. News plant visit decade attack offer against.\nLeader people own since pressure. Word rich coach red. Suddenly community writer.",
+        "bio": "Site test large source fear wrong. Recognize during instead share offer. Standard station very.\nQuality thought message relate hard."
+    },
+    "currency": [
+        "UZS",
+        "Uzbekistani soʻm"
+    ]
+}
