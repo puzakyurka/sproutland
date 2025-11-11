@@ -1,0 +1,25 @@
+{
+    "name": "Evan Miller",
+    "age": 42,
+    "address": {
+        "street": "Sara Ferry",
+        "city": "Martinfurt",
+        "state": "Rhode Island",
+        "zip": "78062"
+    },
+    "contact": {
+        "phone": "9644953252",
+        "servicePhone": "800990044"
+    },
+    "birthday": "1983-24-05",
+    "ip": "137.138.55.181",
+    "foo": "bar",
+    "profile": {
+        "about": "Machine responsibility kind apply what every another. Tell have often. People someone avoid to. Tough hospital memory trial whole act.",
+        "bio": "Through war drug many alone court. Increase service line statement better send according. Might determine green than yourself.\nCommon law second pass. Seem practice quickly toward say decide purpose."
+    },
+    "currency": [
+        "LTL",
+        "Lithuanian litas"
+    ]
+}
